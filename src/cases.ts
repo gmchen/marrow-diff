@@ -1,4 +1,4 @@
-import { parseCsv } from '../../csv'
+import { parseCsv } from './csv'
 import vignettesCsv from './data/marrow_vignettes.csv?raw'
 import scenariosCsv from './data/marrow_scenarios.csv?raw'
 import type { Range } from './rng'

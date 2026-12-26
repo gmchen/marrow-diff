@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { useOfflineStatus, type OfflineStatus } from '../../offline'
+import { useOfflineStatus, type OfflineStatus } from './offline'
 import { SPEEDS, type Mode, type SpeedId } from './speed'
 
 const OFFLINE_TEXT: Record<OfflineStatus, string> = {
@@ -25,11 +25,10 @@ interface Props {
   onIntro: (on: boolean) => void
   mode: Mode
   onMode: (m: Mode) => void
-  onExit: () => void
 }
 
 /** Settings live behind a press-and-hold so a toddler's taps can't reach them. */
-export function ParentPanel({ open, onOpen, onClose, speed, onSpeed, seed, onStart, onNew, introOn, onIntro, mode, onMode, onExit }: Props) {
+export function ParentPanel({ open, onOpen, onClose, speed, onSpeed, seed, onStart, onNew, introOn, onIntro, mode, onMode }: Props) {
   const timer = useRef<number>(0)
   const cancel = () => window.clearTimeout(timer.current)
   const [typed, setTyped] = useState('')
@@ -105,7 +104,6 @@ export function ParentPanel({ open, onOpen, onClose, speed, onSpeed, seed, onSta
             <h2>Offline</h2>
             <p className="offline-status">{OFFLINE_TEXT[offline]}</p>
             <div className="row">
-              <button onClick={onExit}>Exit</button>
               <button onClick={onClose}>Close</button>
             </div>
           </div>

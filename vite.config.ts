@@ -12,9 +12,9 @@ export default defineConfig({
       includeAssets: ['apple-touch-icon.png'],
       workbox: { globPatterns: ['**/*.{js,css,html,svg,png}'] },
       manifest: {
-        name: 'Little Science Lab',
-        short_name: 'Science Lab',
-        description: 'Tap-and-explore science activities for little ones.',
+        name: 'Marrow Diff',
+        short_name: 'Marrow Diff',
+        description: 'Count the cells in a toddler-sized bone marrow.',
         display: 'fullscreen',
         orientation: 'any',
         background_color: '#fdf3e3',

@@ -14,8 +14,8 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / "src/apps/granulopoiesis/art/granulopoiesis_v4.2_sizes_granules_circleversion.svg"
-OUT = ROOT / "src/apps/granulopoiesis/cells"
+SRC = ROOT / "src/art/granulopoiesis_v4.2_sizes_granules_circleversion.svg"
+OUT = ROOT / "src/cells"
 
 SVG = "http://www.w3.org/2000/svg"
 for prefix, uri in {

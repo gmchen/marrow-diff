@@ -9,7 +9,7 @@ export const SPEEDS = {
 
 export type SpeedId = keyof typeof SPEEDS
 
-const KEY = 'little-science-lab.granulopoiesis.speed'
+const KEY = 'marrow-diff.speed'
 
 function load(): SpeedId {
   try {
@@ -34,7 +34,7 @@ export function useSpeed(): [SpeedId, (s: SpeedId) => void] {
   return [speed, set]
 }
 
-const INTRO_KEY = 'little-science-lab.granulopoiesis.caseIntro'
+const INTRO_KEY = 'marrow-diff.caseIntro'
 
 /** Whether each new biopsy opens with its clinical vignette (on) or goes straight to the marrow (off). */
 export function useIntroSetting(): [boolean, (on: boolean) => void] {
@@ -58,7 +58,7 @@ export function useIntroSetting(): [boolean, (on: boolean) => void] {
 
 export type Mode = 'count' | 'identify' | 'differentiate'
 
-const MODE_KEY = 'little-science-lab.granulopoiesis.mode'
+const MODE_KEY = 'marrow-diff.mode'
 const MODES: Mode[] = ['count', 'identify', 'differentiate']
 
 /**

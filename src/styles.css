@@ -51,20 +51,3 @@ img {
   -webkit-user-drag: none;
   pointer-events: none;
 }
-
-.hub {
-  height: 100%;
-  display: flex;
-  gap: 24px;
-  align-items: center;
-  justify-content: center;
-}
-
-.hub-tile {
-  width: 220px;
-  height: 220px;
-  border-radius: 40px;
-  border: none;
-  background: #e8dcf2;
-  font-size: 1.4rem;
-}
